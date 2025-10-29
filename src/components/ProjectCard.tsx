@@ -40,7 +40,7 @@ export default function ProjectCard({
       {/* Content - flex-grow to make sure content pushes buttons to the bottom */}
       <div className="p-5 flex flex-col flex-grow">
         <div>
-          <h3 className="text-xl font-semibold text-white mb-2">{title}</h3>
+          <h3 className="text-xl font-semibold text-black mb-2">{title}</h3>
           
           {/* FIX 1: Changed text-black to text-gray-300 for visibility on dark background */}
           <p className="text-gray-800 text-sm mb-3">{description}</p>
